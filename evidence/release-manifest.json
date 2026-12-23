@@ -1,10 +1,10 @@
 {
   "attach_file": "federal_election_returns.duckdb",
   "build": {
-    "built_at": "2026-12-23T02:01:22Z",
+    "built_at": "2026-12-23T02:31:19Z",
     "command": "build_database.py",
     "environment": "python 3.12.3, duckdb 1.5.5, Linux x86_64",
-    "git_commit": "87106eb736a1b82f4b07da4bc768da35fbe6a068"
+    "git_commit": "c9be416ba6743881742ae50a9dbc5d6e8120d3fa"
   },
   "coverage": {
     "data_date_range": "2016-11-08..2024-11-05 general elections (5 cycles; finance summaries and IEs 2016-2024)",
@@ -17,7 +17,7 @@
       "bytes": 20983808,
       "name": "federal_election_returns.duckdb",
       "role": "database",
-      "sha256": "b7cd4f7fd30392493eaee9327e4b8c987886586f3d9a07faf585865dd2e0ff86"
+      "sha256": "d4ef21417642ea0d8c458f339ad24b4b78298f6fdf9eb86c905a21b3d2149b6c"
     },
     {
       "bytes": 34561,
@@ -31,8 +31,8 @@
   "publication": {
     "command": "tools/publish.py",
     "environment": "python 3.12.3, duckdb 1.5.5, Linux x86_64",
-    "git_commit": "87106eb736a1b82f4b07da4bc768da35fbe6a068",
-    "published_at": "2026-12-23T02:01:24Z"
+    "git_commit": "c9be416ba6743881742ae50a9dbc5d6e8120d3fa",
+    "published_at": "2026-12-23T02:31:20Z"
   },
   "reader_checks": {
     "python": {
@@ -286,20 +286,20 @@
     "note": "Official FEC Federal Elections workbooks, the Clerk of the House 2024 statistics PDF, FEC weball/webl/candidate-summary bulk files, and the pinned Nason/fec-database revision for the candidate master, committee links and independent expenditures. Each file's URL, byte size and SHA-256 are pinned in the in-database sources table."
   },
   "verified": {
-    "data_revision": "3c76d3c46e6ab2abcf120452da45cac0decd0a11",
+    "data_revision": "64038c9cf620eaf4814834ae7836ce1a9396a80c",
     "methods": {
       "DICTIONARY.md": "git-blob-sha1",
       "README.md": "git-blob-sha1",
       "federal_election_returns.duckdb": "lfs-sha256",
       "release-manifest.json": "git-blob-sha1"
     },
-    "revision": "4c29f6b075d7097ca9ae758e6f344150cc90ddab",
+    "revision": "5aa8db9ebd4ad59e6ae7024a993cf03c39d210d6",
     "urls": {
-      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/4c29f6b075d7097ca9ae758e6f344150cc90ddab/DICTIONARY.md",
-      "README.md": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/4c29f6b075d7097ca9ae758e6f344150cc90ddab/README.md",
-      "federal_election_returns.duckdb": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/4c29f6b075d7097ca9ae758e6f344150cc90ddab/federal_election_returns.duckdb",
-      "release-manifest.json": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/4c29f6b075d7097ca9ae758e6f344150cc90ddab/release-manifest.json"
+      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/5aa8db9ebd4ad59e6ae7024a993cf03c39d210d6/DICTIONARY.md",
+      "README.md": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/5aa8db9ebd4ad59e6ae7024a993cf03c39d210d6/README.md",
+      "federal_election_returns.duckdb": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/5aa8db9ebd4ad59e6ae7024a993cf03c39d210d6/federal_election_returns.duckdb",
+      "release-manifest.json": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/5aa8db9ebd4ad59e6ae7024a993cf03c39d210d6/release-manifest.json"
     },
-    "verified_at": "2026-12-23T02:01:59Z"
+    "verified_at": "2026-12-23T02:32:26Z"
   }
 }

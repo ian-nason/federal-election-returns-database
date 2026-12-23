@@ -72,8 +72,8 @@
   "not_applicable_write_in_group": 1255,
   "id_not_in_fec_candidates": 136,
   "no_id": 550,
-  "ambiguous_ballot_list_match": 5,
   "published_id_malformed": 105,
+  "ambiguous_ballot_list_match": 5,
   "matched": 11939,
   "matched_geo_mismatch": 168,
   "matched_other_cycle_only": 154
