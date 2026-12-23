@@ -545,7 +545,7 @@ Rows: 20,423
 
 ## ie_candidate_summary
 
-Independent expenditures (outside spending) aggregated per candidate, cycle, support/oppose flag and election type, from the itemized IE records in the pinned fec database. Filings superseded by a later amendment are removed before aggregation so amended spending is counted once. IE dollars are spending BY OTHER committees about a candidate; they are never part of, and must never be added to, the candidate committee receipts or disbursements in the finance_* tables. Support and oppose rows must never be netted or summed together.
+Independent expenditures (outside spending) aggregated per candidate, cycle, support/oppose flag and election type, from the itemized IE records in the pinned fec database. Filings superseded by a later amendment are removed before aggregation so amended spending is counted once. IE dollars are spending BY OTHER committees about a candidate; they are never part of, and must never be added to, the candidate committee receipts or disbursements in the finance_* tables. Support and oppose rows must never be netted or summed together. Amounts are as filed: the FEC bulk file contains a few facially erroneous filings (multi-billion-dollar self-reported F5 records, visible here as aggregates with tiny n_records and impossible totals, e.g. cand_id H2NY05118 in 2022); they are kept verbatim and never repaired, so bound or inspect outliers before summing across candidates.
 
 Rows: 5,933
 

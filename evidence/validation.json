@@ -72,8 +72,8 @@
   "not_applicable_write_in_group": 1255,
   "id_not_in_fec_candidates": 136,
   "no_id": 550,
-  "published_id_malformed": 105,
   "ambiguous_ballot_list_match": 5,
+  "published_id_malformed": 105,
   "matched": 11939,
   "matched_geo_mismatch": 168,
   "matched_other_cycle_only": 154
@@ -96,5 +96,47 @@
   "2024|": 191943.0,
   "2024|O": 2554378777.0,
   "2024|S": 45784528376.0
- }
+ },
+ "ie_largest_aggregates_as_filed": [
+  [
+   2022,
+   "H2NY05118",
+   "Akhlaghy, Nader",
+   "S",
+   21299999999.0,
+   3
+  ],
+  [
+   2024,
+   "P40019226",
+   "Akhlaghy, Nader",
+   "S",
+   18778412568.0,
+   2
+  ],
+  [
+   2024,
+   "P40007304",
+   "Akhlaghy, Nader",
+   "S",
+   17938007416.0,
+   2
+  ],
+  [
+   2022,
+   "H2NY05118",
+   "Akhlaghy, Nader",
+   "S",
+   9999999999.0,
+   1
+  ],
+  [
+   2024,
+   "S4OK00398",
+   "Bounnharat, Amandra",
+   "S",
+   6347882325.0,
+   1
+  ]
+ ]
 }

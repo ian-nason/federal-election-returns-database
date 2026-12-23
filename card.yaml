@@ -98,5 +98,10 @@ footer: |
     use the pinned `fec` dataset for itemized data. Itemized individual
     contributions are a subset of, never a substitute for, total receipts.
 
+  * Independent-expenditure aggregates are as filed with the FEC: a few
+    facially erroneous multi-billion-dollar self-filed records exist upstream
+    and are kept verbatim (they are visible as impossible totals with tiny
+    `n_records`); inspect or bound outliers before summing across candidates.
+
   Join hints, column descriptions and per-table notes are in the in-database
   `_metadata` / `_columns` tables and in DICTIONARY.md.

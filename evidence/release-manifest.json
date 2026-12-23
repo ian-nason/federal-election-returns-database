@@ -1,0 +1,305 @@
+{
+  "attach_file": "federal_election_returns.duckdb",
+  "build": {
+    "built_at": "2026-12-23T02:01:22Z",
+    "command": "build_database.py",
+    "environment": "python 3.12.3, duckdb 1.5.5, Linux x86_64",
+    "git_commit": "87106eb736a1b82f4b07da4bc768da35fbe6a068"
+  },
+  "coverage": {
+    "data_date_range": "2016-11-08..2024-11-05 general elections (5 cycles; finance summaries and IEs 2016-2024)",
+    "last_rebuilt": "2026-12-23"
+  },
+  "dataset_id": "federal-election-returns",
+  "dictionary_file": "DICTIONARY.md",
+  "files": [
+    {
+      "bytes": 20983808,
+      "name": "federal_election_returns.duckdb",
+      "role": "database",
+      "sha256": "b7cd4f7fd30392493eaee9327e4b8c987886586f3d9a07faf585865dd2e0ff86"
+    },
+    {
+      "bytes": 34561,
+      "name": "DICTIONARY.md",
+      "role": "dictionary",
+      "sha256": "34e247f9453198e82af5c7645d6e72387549b68bc089732ceba94f04bc8638f6"
+    }
+  ],
+  "hf_repo": "Nason/federal-election-returns",
+  "manifest_version": 2,
+  "publication": {
+    "command": "tools/publish.py",
+    "environment": "python 3.12.3, duckdb 1.5.5, Linux x86_64",
+    "git_commit": "87106eb736a1b82f4b07da4bc768da35fbe6a068",
+    "published_at": "2026-12-23T02:01:24Z"
+  },
+  "reader_checks": {
+    "python": {
+      "base_tables": 21,
+      "duckdb": "1.5.5",
+      "first_table": "ballot_candidates_2024",
+      "first_table_rows": 1604
+    },
+    "r": {
+      "base_tables": 21,
+      "duckdb": "1.5.5",
+      "first_table": "ballot_candidates_2024",
+      "first_table_rows": 1604,
+      "rscript": "/home/inason/miniconda3/envs/datapond-r/bin/Rscript"
+    }
+  },
+  "rights": {
+    "license": "other",
+    "license_link": "https://www.usa.gov/government-works",
+    "license_name": "us-government-works"
+  },
+  "schema": {
+    "table_rows": {
+      "ballot_candidates_2024": 1604,
+      "ballot_lines": 15143,
+      "candidate_committees": 36944,
+      "candidate_contest": 14353,
+      "clerk_2024_lines": 1909,
+      "clerk_2024_recap": 903,
+      "contest_totals": 5716,
+      "contests": 2424,
+      "fec_candidate_bridge": 14353,
+      "fec_candidates_snapshot": 40899,
+      "finance_candidate_summary": 23386,
+      "finance_weball": 18580,
+      "finance_webl": 12442,
+      "ge_summary_official": 566,
+      "house_senate_results": 20423,
+      "ie_candidate_summary": 5933,
+      "party_labels": 347,
+      "president_2024_cells": 704,
+      "president_state_results": 2067,
+      "sources": 27,
+      "workbook_notes": 192
+    },
+    "tables": 21,
+    "technical_tables_excluded": [
+      "_columns",
+      "_metadata"
+    ],
+    "total_rows": 218915,
+    "views": [
+      "v_candidate_finance",
+      "v_contest_winners",
+      "v_general_candidate_results",
+      "v_house_state_party_cycle"
+    ]
+  },
+  "sources": {
+    "files": [
+      {
+        "bytes": 1793414,
+        "file_name": "2024congressgecands.xlsx",
+        "role": "context",
+        "sha256": "b142427552dd9f5b7ce1a72393d9ad5ac3d58773c9c53202759e04c8835103b3",
+        "url": "https://www.fec.gov/documents/5548/2024congressgecands.xlsx"
+      },
+      {
+        "bytes": 21376,
+        "file_name": "2024presgeresults.xlsx",
+        "role": "results",
+        "sha256": "68acdee2924d771b92a05cd950dec850b462c633c05563207ac7e206116e7366",
+        "url": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+      },
+      {
+        "bytes": 32602,
+        "file_name": "all_candidates_description.html",
+        "role": "documentation",
+        "sha256": "e058980ff3c345c53741e25b4e104a760b25860e5bb2e80711495d04de168a22",
+        "url": "https://www.fec.gov/campaign-finance-data/all-candidates-file-description/"
+      },
+      {
+        "bytes": 1657972,
+        "file_name": "candidate_summary_2016.csv",
+        "role": "finance",
+        "sha256": "62e6e26926e0e52b02f2c7ee003f7e7cf70d0e3c7c4c9cbe1c458b7c23e4bdfd",
+        "url": "https://www.fec.gov/files/bulk-downloads/2016/candidate_summary_2016.csv"
+      },
+      {
+        "bytes": 1470129,
+        "file_name": "candidate_summary_2018.csv",
+        "role": "finance",
+        "sha256": "aa966f509ca1910435a5ec36716cc110ce49c5fd8ea105fbc5ca741683028ee1",
+        "url": "https://www.fec.gov/files/bulk-downloads/2018/candidate_summary_2018.csv"
+      },
+      {
+        "bytes": 1908979,
+        "file_name": "candidate_summary_2020.csv",
+        "role": "finance",
+        "sha256": "a112d5318fcbd3d9ecbd55d57990f97910cbbb7c400b046fc6252715f9768f67",
+        "url": "https://www.fec.gov/files/bulk-downloads/2020/candidate_summary_2020.csv"
+      },
+      {
+        "bytes": 1730714,
+        "file_name": "candidate_summary_2022.csv",
+        "role": "finance",
+        "sha256": "b0d117e087e82fe1aa6711ca112e5ae91a2b0445a6a7110807413940e105635a",
+        "url": "https://www.fec.gov/files/bulk-downloads/2022/candidate_summary_2022.csv"
+      },
+      {
+        "bytes": 1950988,
+        "file_name": "candidate_summary_2024.csv",
+        "role": "finance",
+        "sha256": "d0fc24a9ec17cbded781495a8a51503a33b8106c6f1c113a22cb2aac3de5d55e",
+        "url": "https://www.fec.gov/files/bulk-downloads/2024/candidate_summary_2024.csv"
+      },
+      {
+        "bytes": 39885,
+        "file_name": "candidate_summary_description.html",
+        "role": "documentation",
+        "sha256": "47d0521fe68400e64090fb2cd0248c230b782926eeb46d18429c991c729c115b",
+        "url": "https://www.fec.gov/campaign-finance-data/candidate-summary-file-description/"
+      },
+      {
+        "bytes": null,
+        "file_name": "fec.duckdb (pinned attach)",
+        "role": "bridge-source",
+        "sha256": null,
+        "url": "https://huggingface.co/datasets/Nason/fec-database/resolve/3d8b746f2eda545f82b7976bd86069eb6bdaf8b6/fec.duckdb"
+      },
+      {
+        "bytes": 1549194,
+        "file_name": "federalelections2016.xlsx",
+        "role": "results",
+        "sha256": "b4a1d1383602bc388cfbdf1fbea2476476d32e0b44b44236d3a3910fa9782eb6",
+        "url": "https://www.fec.gov/documents/1890/federalelections2016.xlsx"
+      },
+      {
+        "bytes": 602712,
+        "file_name": "federalelections2018.xlsx",
+        "role": "results",
+        "sha256": "f2c42311862b4927df2ca5908c5f9c8f8da6221a8db88fd00434a22ec1e0e303",
+        "url": "https://www.fec.gov/documents/2706/federalelections2018.xlsx"
+      },
+      {
+        "bytes": 6251110,
+        "file_name": "federalelections2020.xlsx",
+        "role": "results",
+        "sha256": "5073b6d2c76c86c941508dfb1a11cc497e8529b0068c5132aceb0f385c19352e",
+        "url": "https://www.fec.gov/documents/4228/federalelections2020.xlsx"
+      },
+      {
+        "bytes": 3179722,
+        "file_name": "federalelections2022.xlsx",
+        "role": "results",
+        "sha256": "cdb258ea23803e50d752bcea19faa39b3c201eb960094bcb556c3a38c2350897",
+        "url": "https://www.fec.gov/documents/5676/federalelections2022.xlsx"
+      },
+      {
+        "bytes": 608100,
+        "file_name": "statistics2024.pdf",
+        "role": "clerk",
+        "sha256": "d4ba800fc17135b616ae556c92861080ab962d95916ace34b546c5aac824aec4",
+        "url": "https://clerk.house.gov/member_info/electionInfo/2024/statistics2024.pdf"
+      },
+      {
+        "bytes": 11645,
+        "file_name": "weball.txt",
+        "role": "documentation",
+        "sha256": "1ec124d762ca3e7c14ab056b2929ef63af6aebbc757c62e531b90b55f01c15b5",
+        "url": "https://www.fec.gov/files/bulk-downloads/data_dictionaries/weball.txt"
+      },
+      {
+        "bytes": 132262,
+        "file_name": "weball16.zip",
+        "role": "finance",
+        "sha256": "9362f7a14194e6bffbfd24e7207de7dd7613ded77c6ccb822ac6a730bd4208f6",
+        "url": "https://www.fec.gov/files/bulk-downloads/2016/weball16.zip"
+      },
+      {
+        "bytes": 171196,
+        "file_name": "weball18.zip",
+        "role": "finance",
+        "sha256": "8300737cc76343a414c80f933c3ab7f462925749528ba4fc1cd79c57f8e655a9",
+        "url": "https://www.fec.gov/files/bulk-downloads/2018/weball18.zip"
+      },
+      {
+        "bytes": 183085,
+        "file_name": "weball20.zip",
+        "role": "finance",
+        "sha256": "9ae3dd378e99f2b8026e47db43816fc7ce1596c6352f6314e63393e4927c5624",
+        "url": "https://www.fec.gov/files/bulk-downloads/2020/weball20.zip"
+      },
+      {
+        "bytes": 190725,
+        "file_name": "weball22.zip",
+        "role": "finance",
+        "sha256": "4f8966e8ce4ba563d57acfc40e2ca0e3eaa668787f01783a442553e5ff3f17ec",
+        "url": "https://www.fec.gov/files/bulk-downloads/2022/weball22.zip"
+      },
+      {
+        "bytes": 174295,
+        "file_name": "weball24.zip",
+        "role": "finance",
+        "sha256": "2bb156379b928c3749114b1a33c37efdddc4729072824196ceff3102ba093ec0",
+        "url": "https://www.fec.gov/files/bulk-downloads/2024/weball24.zip"
+      },
+      {
+        "bytes": 11645,
+        "file_name": "webl.txt",
+        "role": "documentation",
+        "sha256": "1ec124d762ca3e7c14ab056b2929ef63af6aebbc757c62e531b90b55f01c15b5",
+        "url": "https://www.fec.gov/files/bulk-downloads/data_dictionaries/webl.txt"
+      },
+      {
+        "bytes": 96226,
+        "file_name": "webl16.zip",
+        "role": "finance",
+        "sha256": "f40a78fbb04cfe43eef5dbf0367a908a8e8636d5ecda2d591ede3d256cb1c2b4",
+        "url": "https://www.fec.gov/files/bulk-downloads/2016/webl16.zip"
+      },
+      {
+        "bytes": 135031,
+        "file_name": "webl18.zip",
+        "role": "finance",
+        "sha256": "43fd4a938fa777fe71ec435d253193c716154516cd7707de8bed69f4b4861d8e",
+        "url": "https://www.fec.gov/files/bulk-downloads/2018/webl18.zip"
+      },
+      {
+        "bytes": 134560,
+        "file_name": "webl20.zip",
+        "role": "finance",
+        "sha256": "89c51fd61e1d44874859a1ab05561c49b3e5a35d633c096d28fb8cae454f65e8",
+        "url": "https://www.fec.gov/files/bulk-downloads/2020/webl20.zip"
+      },
+      {
+        "bytes": 143822,
+        "file_name": "webl22.zip",
+        "role": "finance",
+        "sha256": "5f43682605044f964698cf6cbaba104c3cb6251913809557484966ad00841db7",
+        "url": "https://www.fec.gov/files/bulk-downloads/2022/webl22.zip"
+      },
+      {
+        "bytes": 121855,
+        "file_name": "webl24.zip",
+        "role": "finance",
+        "sha256": "8300cea4eaf0510d6824dff5c37b1ad4e842fce4d7c6f95bddc753cf6cb8764c",
+        "url": "https://www.fec.gov/files/bulk-downloads/2024/webl24.zip"
+      }
+    ],
+    "note": "Official FEC Federal Elections workbooks, the Clerk of the House 2024 statistics PDF, FEC weball/webl/candidate-summary bulk files, and the pinned Nason/fec-database revision for the candidate master, committee links and independent expenditures. Each file's URL, byte size and SHA-256 are pinned in the in-database sources table."
+  },
+  "verified": {
+    "data_revision": "3c76d3c46e6ab2abcf120452da45cac0decd0a11",
+    "methods": {
+      "DICTIONARY.md": "git-blob-sha1",
+      "README.md": "git-blob-sha1",
+      "federal_election_returns.duckdb": "lfs-sha256",
+      "release-manifest.json": "git-blob-sha1"
+    },
+    "revision": "4c29f6b075d7097ca9ae758e6f344150cc90ddab",
+    "urls": {
+      "DICTIONARY.md": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/4c29f6b075d7097ca9ae758e6f344150cc90ddab/DICTIONARY.md",
+      "README.md": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/4c29f6b075d7097ca9ae758e6f344150cc90ddab/README.md",
+      "federal_election_returns.duckdb": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/4c29f6b075d7097ca9ae758e6f344150cc90ddab/federal_election_returns.duckdb",
+      "release-manifest.json": "https://huggingface.co/datasets/Nason/federal-election-returns/resolve/4c29f6b075d7097ca9ae758e6f344150cc90ddab/release-manifest.json"
+    },
+    "verified_at": "2026-12-23T02:01:59Z"
+  }
+}

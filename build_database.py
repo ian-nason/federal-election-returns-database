@@ -82,7 +82,7 @@ TABLE_DESCRIPTIONS = {
     'candidate_committees': 'fec.candidate_committee_links (pinned fec database, revision 3d8b746f) for cycles 2016-2024 with designation decode: principal (P) vs authorized (A) and other designations kept distinct, plus per-row validity flags (linkage cycle vs stored cycle, agreement with the candidate\'s CAND_PCC).',
     'finance_weball': 'FEC "All candidates" bulk summary file (weball), cycles 2016-2024, all 30 published fields under their documented names, one row per campaign per cycle. Figures are cycle-to-date through CVG_END_DT as filed (amendments included at retrieval time, 2026-12-22). Itemized detail tables are not a substitute for these totals, and these totals are not pre-vote information when CVG_END_DT is after election day.',
     'finance_webl': 'FEC "Current campaigns" House/Senate bulk summary file (webl), cycles 2016-2024, same 30-field layout as weball, limited to campaigns for that cycle\'s election.',
-    'ie_candidate_summary': 'Independent expenditures (outside spending) aggregated per candidate, cycle, support/oppose flag and election type, from the itemized IE records in the pinned fec database. Filings superseded by a later amendment are removed before aggregation so amended spending is counted once. IE dollars are spending BY OTHER committees about a candidate; they are never part of, and must never be added to, the candidate committee receipts or disbursements in the finance_* tables. Support and oppose rows must never be netted or summed together.',
+    'ie_candidate_summary': 'Independent expenditures (outside spending) aggregated per candidate, cycle, support/oppose flag and election type, from the itemized IE records in the pinned fec database. Filings superseded by a later amendment are removed before aggregation so amended spending is counted once. IE dollars are spending BY OTHER committees about a candidate; they are never part of, and must never be added to, the candidate committee receipts or disbursements in the finance_* tables. Support and oppose rows must never be netted or summed together. Amounts are as filed: the FEC bulk file contains a few facially erroneous filings (multi-billion-dollar self-reported F5 records, visible here as aggregates with tiny n_records and impossible totals, e.g. cand_id H2NY05118 in 2022); they are kept verbatim and never repaired, so bound or inspect outliers before summing across candidates.',
     'finance_candidate_summary': 'FEC website per-cycle candidate summary export (candidate_summary_YYYY.csv), cycles 2016-2024: all published columns verbatim plus typed companions for coverage dates and headline amounts. Unlike weball it carries Coverage_Start_Date, itemized vs unitemized individual contributions and the full receipt/disbursement breakdown.',
 }
 
@@ -1150,6 +1150,9 @@ def run_validation(con, out_json):
              ie_dup == 0 and ie_cycles == 5 and ie_neg == 0)
     results['ie_total_by_sup_opp'] = {f"{c}|{s}": float(v) for c, s, v in con.execute(
         "SELECT cycle, sup_opp, ROUND(SUM(total_amount)) FROM ie_candidate_summary GROUP BY 1,2 ORDER BY 1,2").fetchall()}
+    results['ie_largest_aggregates_as_filed'] = [list(r) for r in con.execute(
+        """SELECT cycle, cand_id, cand_name, sup_opp, total_amount, n_records
+        FROM ie_candidate_summary ORDER BY total_amount DESC LIMIT 5""").fetchall()]
 
     dupes = con.execute("SELECT COUNT(*) FROM contests WHERE NOT is_canonical").fetchone()[0]
     ck.check('13 non-canonical duplicate publications, all special elections', dupes == 13)
