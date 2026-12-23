@@ -1,0 +1,160 @@
+--- state_abbr | winner | party_labels | winner_votes | winner_share | margin_vs_runner_up | winning_stage
+PA | Dave McCormick | Republican | 3399295 | 0.4882 | 0.0022 | general
+MI | Elissa Slotkin | Democrat | 2712686 | 0.4864 | 0.0034 | general
+WI | Tammy Baldwin | Democrat | 1672777 | 0.4933 | 0.0085 | general
+NV | Jacky Rosen | Democrat | 701105 | 0.4787 | 0.0164 | general
+AZ | Ruben Gallego | Democrat | 1676335 | 0.5006 | 0.0241 | general
+OH | Bernie Moreno | Republican | 2857383 | 0.5009 | 0.0362 | general
+NE | Deb Fischer | Republican | 499124 | 0.5319 | 0.0667 | general
+MT | Tim Sheehy | Republican | 319682 | 0.5264 | 0.0714 | general
+TX | Ted Cruz | Republican | 5990741 | 0.5305 | 0.085 | general
+VA | Tim Kaine | Democrat | 2417115 | 0.5437 | 0.0893 | general
+NJ | Andy Kim | Democrat | 2161491 | 0.5361 | 0.0962 | general
+NM | Martin Heinrich | Democrat | 497333 | 0.5506 | 0.1011 | general
+MD | Angela Alsobrooks | Democrat | 1650912 | 0.5464 | 0.118 | general
+FL | Rick Scott | Republican | 5977706 | 0.5557 | 0.1278 | general
+MO | Josh Hawley | Republican | 1651907 | 0.5557 | 0.1373 | general
+MN | Amy Klobuchar | Democrat | 1792441 | 0.562 | 0.157 | general
+NE | Pete Ricketts | Republican | 585103 | 0.6258 | 0.1606 | general
+DE | Lisa Blunt Rochester | Democrat | 283298 | 0.5659 | 0.1709 | general
+ME | Angus S. King, Jr. | Independent | 427331 | 0.5206 | 0.1742 | general
+CA | Adam B. Schiff | Democrat | 8837051 | 0.5875 | 0.175 | general
+CA | Adam B. Schiff | Democrat | 9036252 | 0.5887 | 0.1762 | general
+NY | Kirsten E. Gillibrand | Democrat/Working Families | 4711298 | 0.5882 | 0.1829 | general
+WA | Maria Cantwell | Democrat | 2252577 | 0.5909 | 0.1845 | general
+CT | Christopher Murphy | Democrat/Working Families | 1000695 | 0.5858 | 0.1888 | general
+MA | Elizabeth Warren | Democrat | 2041668 | 0.5981 | 0.1981 | general
+... (35 rows)
+--- state_abbr | candidate_name | total_receipts | total_disbursements | coverage_end_date | covers_post_election_activity
+TX | Ted Cruz | 74050030.94 | 75643604.41 | 2024-12-31 | True
+AZ | Ruben Gallego | 64657199.96 | 65722622.25 | 2024-12-31 | True
+MI | Elissa Slotkin | 51937060.20 | 51654344.82 | 2024-12-31 | True
+WI | Tammy Baldwin | 50228545.14 | 53242337.24 | 2024-12-31 | True
+CA | Adam B. Schiff | 48149196.78 | 62791130.49 | 2024-12-31 | True
+CA | Adam B. Schiff | 48149196.78 | 62791130.49 | 2024-12-31 | True
+NV | Jacky Rosen | 43915245.20 | 46560379.83 | 2024-12-31 | True
+FL | Rick Scott | 36696093.10 | 39942180.08 | 2024-12-31 | True
+PA | Dave McCormick | 35970836.83 | 35373179.48 | 2024-12-31 | True
+MD | Angela Alsobrooks | 31077805.53 | 31027960.15 | 2024-12-31 | True
+MT | Tim Sheehy | 30015786.32 | 28626778.38 | 2024-12-31 | True
+OH | Bernie Moreno | 26920693.53 | 26388504.54 | 2024-12-31 | True
+VA | Tim Kaine | 18308453.68 | 19299348.47 | 2024-12-31 | True
+MN | Amy Klobuchar | 14734556.75 | 14098386.50 | 2024-12-31 | True
+MO | Josh Hawley | 13808806.06 | 17492872.30 | 2024-12-31 | True
+TN | Marsha Blackburn | 13571274.34 | 12059746.53 | 2024-12-31 | True
+CT | Christopher Murphy | 12786118.05 | 11192236.99 | 2024-12-31 | True
+NJ | Andy Kim | 12441003.62 | 11981836.13 | 2024-12-31 | True
+WA | Maria Cantwell | 11147595.82 | 10726015.97 | 2024-12-31 | True
+NM | Martin Heinrich | 10731410.20 | 11549995.00 | 2024-12-31 | True
+DE | Lisa Blunt Rochester | 9934497.35 | 9790040.17 | 2024-12-31 | True
+MA | Elizabeth Warren | 9039537.78 | 7914065.93 | 2024-12-31 | True
+VT | Bernard Sanders | 8207886.33 | 7200347.35 | 2024-12-31 | True
+WY | John Barrasso | 7761388.01 | 4520535.91 | 2024-12-31 | True
+MS | Roger F. Wicker | 7420578.92 | 6979484.06 | 2024-12-31 | True
+... (35 rows)
+--- state_abbr | candidate_name | ie_supporting | ie_opposing | campaign_own_spending
+OH | Bernie Moreno | 66517528.78000001 | 85573863.53999996 | 26388504.54
+OH | Sherrod Brown | 24678091.679999996 | 115059215.89999998 | 99564642.30
+PA | Robert P. Casey, Jr. | 19445653.92 | 110834980.24000001 | 60234187.73
+PA | Dave McCormick | 29151804.28 | 78013792.33999997 | 35373179.48
+MT | Tim Sheehy | 18476107.289999995 | 64478968.04999999 | 28626778.38
+MT | Jon Tester | 14984454.090000002 | 64341366.31999999 | 95689258.19
+MI | Elissa Slotkin | 23810275.54 | 53994912.59 | 51654344.82
+MI | Mike Rogers | 24092454.68 | 39089325.24 | 12992665.22
+WI | Tammy Baldwin | 7162839.19 | 51277156.94 | 53242337.24
+NV | Sam Brown | 9953459.24 | 45238097.86000002 | 23799770.21
+WI | Eric Hovde | 7324669.12 | 39962821.620000005 | 31822973.40
+AZ | Ruben Gallego | 23144537.430000003 | 20942371.239999995 | 65722622.25
+TX | Colin Z. Allred | 11653755.470000003 | 32404939.29 | 94530048.03
+NV | Jacky Rosen | 6913523.23 | 30328935.58 | 46560379.83
+AZ | Kari Lake | 1866619.7800000003 | 30249298.509999998 | 26033985.72
+--- match_status | candidates | general_votes | pct_candidates | pct_votes
+matched | 6384 | 1127390578 | 90.28 | 97.36
+matched_name_mismatch | 16 | 11263303 | 0.23 | 0.97
+id_not_in_fec_candidates | 92 | 6699438 | 1.3 | 0.58
+matched_geo_mismatch | 66 | 4832629 | 0.93 | 0.42
+no_id | 384 | 3566476 | 5.43 | 0.31
+published_id_malformed | 43 | 2685952 | 0.61 | 0.23
+matched_other_cycle_only | 81 | 1001858 | 1.15 | 0.09
+ambiguous_ballot_list_match | 5 | 486130 | 0.07 | 0.04
+--- candidate_name | line_kind | party_label | general_votes | combined_votes | counts_toward_candidate_votes
+Lawler, Michael V. | candidate | R | 125738 | 143550 | True
+Lawler, Michael V. | candidate | CRV | 17812 | 143550 | True
+Lawler, Michael V. | combined_total | Combined Parties: | None | 143550 | False
+Maloney, Sean Patrick | candidate | D | 133457 | 141730 | True
+Maloney, Sean Patrick | candidate | WF | 8273 | 141730 | True
+Maloney, Sean Patrick | combined_total | Combined Parties: | None | 141730 | False
+Scattered | scattered_writein | W | 150 | None | True
+--- candidate_name | party_labels | general_votes_total | share_general | ge_runoff_votes | share_runoff | is_winner | winning_stage
+Perdue, David A.  | R | 2462617 | 0.4973 | 2214979 | 0.4939 | False | None
+Ossoff, Jon | D | 2374519 | 0.4795 | 2269923 | 0.5061 | True | general_runoff
+Hazel, Shane | LIB | 115039 | 0.0232 | None | None | False | None
+DeJesus, Marckeith | D | None | None | None | None | False | None
+McCracken, Tricia Carpenter | D | None | None | None | None | False | None
+Smith, Maya Dillard | D | None | None | None | None | False | None
+Riggs Amico, Sarah | D | None | None | None | None | False | None
+Tomlinson, Teresa Pike | D | None | None | None | None | False | None
+Knox, James | D | None | None | None | None | False | None
+Warnock, Raphael  | D | 1617035 | 0.329 | 2289113 | 0.5104 | True | general_runoff
+Loeffler, Kelly  | R | 1273214 | 0.2591 | 2195841 | 0.4896 | False | None
+Collins, Doug | R | 980454 | 0.1995 | None | None | False | None
+Jackson, Deborah  | D | 324118 | 0.066 | None | None | False | None
+Lieberman, Matt | D | 136021 | 0.0277 | None | None | False | None
+Johnson-Shealey, Tamara | D | 106767 | 0.0217 | None | None | False | None
+James, Jamesia | D | 94406 | 0.0192 | None | None | False | None
+Grayson, Derrick E. | R | 51592 | 0.0105 | None | None | False | None
+Slade, Joy Felicia | D | 44945 | 0.0091 | None | None | False | None
+Jackson, Annette Davis | R | 44335 | 0.009 | None | None | False | None
+Taylor, Kandiss | R | 40349 | 0.0082 | None | None | False | None
+Johnson , A. Wayne | R | 36176 | 0.0074 | None | None | False | None
+Slowinski, Brian | LIB | 35431 | 0.0072 | None | None | False | None
+Winfield, Richard Dien | D | 28687 | 0.0058 | None | None | False | None
+Tarver, Ed | D | 26333 | 0.0054 | None | None | False | None
+Buckley, Allen | IND | 17954 | 0.0037 | None | None | False | None
+... (30 rows)
+--- candidate_name | party_labels | general_votes_total | rcv1_votes | rcv2_votes | is_winner | winning_stage
+Golden, Jared Forrest # | D | 153074 | None | 165136 | True | rcv_round_2
+Poliquin, Bruce # | R | 141260 | None | 146142 | False | None
+Bond, Tiffany # | IND | 21655 | None | 0 | False | None
+Scattered # | None | 393 | None | 0 | False | None
+Caruso, Elizabeth M. | R | None | None | None | False | None
+--- candidate_name | result_fec_id | match_status | id_source | general_votes_total | is_winner
+Banyai, Cindy Lyn | H0FL19106 | matched | published_in_results_workbook | 172146 | False
+Figlesthaler, William "Fig" | H0FL19114 | matched | published_in_results_workbook | None | False
+Eagle, Dane | H0FL19122 | matched | published_in_results_workbook | None | False
+Severson, Dan | H0FL19130 | matched | published_in_results_workbook | None | False
+Holden, David | H0FL19155 | matched | published_in_results_workbook | None | False
+Aquino, Darren | H0FL19163 | matched | published_in_results_workbook | None | False
+Henderson, Randy | H0FL19189 | matched | published_in_results_workbook | None | False
+Donalds, Byron | H0FL19205 | id_not_in_fec_candidates | published_in_results_workbook | 272440 | True
+McLaughlin, Christy | H0FL19213 | matched | published_in_results_workbook | None | False
+Askar, Casey | H0FL19221 | matched | published_in_results_workbook | None | False
+Kowal, Daniel | H0FL19247 | matched | published_in_results_workbook | None | False
+Post, Patrick | None | published_id_malformed | published_id_malformed | 3 | False
+--- what | cycle | state_abbr | district_norm | office
+no_published_winner | 2018 | NC | 09 | H
+no_published_winner | 2022 | IN | 02 | H
+winner_without_finance_match | 2016 | CT | 03 | H
+winner_without_finance_match | 2016 | FL | 11 | H
+winner_without_finance_match | 2016 | NC | 02 | H
+winner_without_finance_match | 2016 | WA | 03 | H
+winner_without_finance_match | 2018 | AZ | 02 | H
+winner_without_finance_match | 2018 | HI | 01 | H
+winner_without_finance_match | 2018 | KY | 06 | H
+winner_without_finance_match | 2018 | MD | 06 | H
+winner_without_finance_match | 2018 | NC | 09 | H
+winner_without_finance_match | 2018 | NV | 03 | H
+winner_without_finance_match | 2018 | PA | 07 | H
+winner_without_finance_match | 2018 | PA | 07 | H
+winner_without_finance_match | 2018 | WA | 03 | H
+winner_without_finance_match | 2020 | CA | 25 | H
+winner_without_finance_match | 2020 | CA | 50 | H
+winner_without_finance_match | 2020 | CA | 53 | H
+winner_without_finance_match | 2020 | FL | 19 | H
+winner_without_finance_match | 2020 | LA | 05 | H
+winner_without_finance_match | 2020 | MI | S | S
+winner_without_finance_match | 2020 | OH | 15 | H
+winner_without_finance_match | 2020 | TN | 07 | H
+winner_without_finance_match | 2020 | TN | S | S
+winner_without_finance_match | 2022 | AZ | 01 | H
+... (66 rows)

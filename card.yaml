@@ -1,0 +1,102 @@
+repo: Nason/federal-election-returns
+file: federal_election_returns.duckdb
+pretty_name: US Federal Election Returns 2016-2024 (House, Senate, President) with FEC Candidate-Finance Bridge
+license: other
+license_name: us-government-works
+license_link: https://www.usa.gov/government-works
+tags: [elections, election-returns, congress, house, senate, president, fec, campaign-finance, votes, duckdb]
+size_category: 100K<n<1M
+alias: er
+intro: |
+  Certified federal general-election returns for the 2016, 2018, 2020, 2022
+  and 2024 cycles - every House and Senate contest (regular and special,
+  including runoffs and RCV as published) and the presidential vote by state -
+  plus a verified bridge from each result candidate to their FEC candidate ID,
+  committees and campaign-finance summaries.
+
+  **Returns sources, kept verbatim with provenance.** Cycles 2016-2022 come
+  from the FEC's official *Federal Elections* workbooks
+  (`house_senate_results`: 20,423 rows, every cell of the House/Senate and
+  special-election sheets with sheet and row numbers, party-line detail,
+  primary/runoff/general/GE-runoff columns, RCV round columns, footnotes and
+  blank/total rows preserved). The 2024 congressional results come from the
+  Clerk of the House *Statistics of the Congressional Election* official PDF
+  (`clerk_2024_lines`, with page numbers), independently cross-checked line by
+  line against the Clerk's own recapitulation tables (`clerk_2024_recap`).
+  Presidential results by state for all three presidential cycles, with
+  electoral votes, are in `president_state_results`. The FEC 2024
+  general-election *ballot candidate list* is included as context
+  (`ballot_candidates_2024`) - it lists ballot access, not results.
+
+  **Contest model.** `contests` (2,424 published contests, 2,411 canonical) carries office,
+  state, district, Senate class, regular/special, term type and election
+  dates; special elections republished across workbooks are deduplicated with
+  an explicit `is_canonical` flag, never merged. `ballot_lines` keeps every
+  published line (fusion party lines, combined-party totals, scattered
+  write-ins, "None of these candidates", blank/void ballot accounting) with a
+  `counts_toward_candidate_votes` flag: combined-party totals are published
+  totals and must NEVER be added to their constituent party lines, and RCV
+  round columns must never be summed across rounds. `candidate_contest`
+  (14,353 rows) resolves one general-election total per candidate per contest
+  with an explicit `total_method`, winner flags, the winning stage (general,
+  GE runoff, or final RCV round as printed) and `vote_share_general`, whose
+  denominator is the contest's candidate-countable general votes (combined
+  totals excluded; runoff shares are separate columns, never mixed).
+
+  **Finance bridge and summaries.** `fec_candidate_bridge` links result
+  candidates to FEC IDs using only published IDs (2016-2022 workbooks) or the
+  FEC's own 2024 ballot list (contest + name), validated against the pinned
+  `fec` dataset's candidate master for office, state, district, cycle and
+  name; names alone never establish a link, and every unmatched or ambiguous
+  case keeps its status and evidence (match rate 90.3% of named candidates,
+  97.4% of general-election votes; the residual is dominated by FEC-published
+  ID errors that are preserved and flagged). `finance_weball` / `finance_webl`
+  (FEC all-candidates / current-campaigns summary files) and
+  `finance_candidate_summary` give receipts, disbursements, cash on hand,
+  debts and coverage dates per candidate per cycle - one row per campaign per
+  cycle, so joining through the bridge never duplicates dollars.
+  `ie_candidate_summary` aggregates independent expenditures about each
+  candidate with support and oppose kept separate - outside spending is never
+  part of the candidate's own receipts or disbursements.
+quick_start_sql: |
+  -- 2024 Senate: winner vote share and campaign receipts
+  SELECT w.state_abbr, w.candidate_name, w.party_labels,
+         ROUND(w.vote_share_general, 4) AS share,
+         f.total_receipts, f.coverage_end_date
+  FROM er.v_contest_winners w
+  LEFT JOIN er.v_candidate_finance f USING (candidate_contest_id)
+  WHERE w.cycle = 2024 AND w.office = 'S'
+  ORDER BY w.state_abbr;
+footer: |
+  ## Coverage, reconciliation and honest limits
+
+  * Congressional returns: all 2,411 canonical general-election contests,
+    2016-2024 (House 441/440/441/440/441 regular + 33 specials; Senate
+    34/33/33/34/33 regular + 8 specials; PR's Resident Commissioner is a
+    4-year seat, so it is absent in midterm cycles). 2026 results were not
+    yet published and are not included.
+  * Every state x chamber x cycle candidate sum reconciles exactly to the
+    workbooks' own state-total rows and summary tabs (GE-runoff votes are
+    part of the FEC's published state totals and are reconciled as such),
+    and every district sum to the published district totals. All 472
+    comparable Clerk 2024 contest totals equal an independent extraction of
+    the Clerk's recapitulation tables. 2024 House winners reproduce the
+    119th Congress party division (220 R / 215 D) exactly.
+  * Electoral votes sum to 538 in 2020/2024 and to 531 in 2016 (the FEC's
+    Table 2 prints officially counted votes; 7 faithless-elector votes are
+    footnoted upstream). One source-internal inconsistency is preserved and
+    documented rather than repaired: the FEC's 2020 Texas presidential state
+    total omits its own 460-vote Scattered write-in row.
+  * Two canonical contests have no published winner and are kept that way:
+    NC-09 2018 (results voided; the 2019 new election is a separate
+    contest) and the IN-02 2022 full term (the workbook prints the winner
+    indicator only on the concurrent unexpired-term listing).
+  * Finance summaries are per-campaign cycle totals as of each file's
+    coverage dates (`coverage_end_date` can postdate election day - a
+    summary covering post-election amendments is not what voters knew before
+    the election). Itemized contribution detail is intentionally not here;
+    use the pinned `fec` dataset for itemized data. Itemized individual
+    contributions are a subset of, never a substitute for, total receipts.
+
+  Join hints, column descriptions and per-table notes are in the in-database
+  `_metadata` / `_columns` tables and in DICTIONARY.md.

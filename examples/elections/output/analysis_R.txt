@@ -1,0 +1,255 @@
+Loading required package: DBI
+duckdb is storing downloaded extensions and secrets under ~/.duckdb:
+ℹ /home/inason/.duckdb
+This persists across sessions and is shared with the DuckDB CLI and other clients.
+ℹ Run duckdb(shared_home = FALSE) to use a temporary directory instead.
+ℹ See ?duckdb_storage for details and alternatives.
+[1] 0
+
+=== 2024 House: tightest margins with receipts and coverage dates ===
+ state_abbr district_norm           candidate_name winner_share margin
+         CA            13                Adam Gray       0.5004 0.0009
+         IA            01 Mariannette Miller-Meeks       0.4998 0.0019
+         CA            45               Derek Tran       0.5010 0.0021
+         OH            09             Marcy Kaptur       0.4827 0.0063
+         ME            02          Jared F. Golden       0.5035 0.0069
+         CO            08               Gabe Evans       0.4895 0.0073
+         PA            07        Ryan E. Mackenzie       0.5050 0.0101
+         PA            10              Scott Perry       0.5063 0.0126
+         PA            08       Rob Bresnahan, Jr.       0.5081 0.0162
+         NC            01          Donald G. Davis       0.4952 0.0168
+ total_receipts total_disbursements coverage_end_date
+        6432862             6293279        2024-12-31
+        5800754             5755349        2024-12-31
+        6514155             6186832        2024-12-31
+        5063733             4995853        2024-12-31
+        7943838             7851799        2024-12-31
+        2734309             2659316        2024-12-31
+        1818407             1715167        2024-12-31
+        4528661             4619860        2024-12-31
+        4540166             4487014        2024-12-31
+             NA                  NA              <NA>
+
+=== 2022 Senate: IE support/oppose vs campaign's own disbursements ===
+ state_abbr          candidate_name ie_supporting ie_opposing
+         PA      Fetterman, John K.      33419152    83155675
+         GA Walker, Herschel Junior      28191571    83700920
+         GA        Warnock, Raphael      36615966    66319368
+         PA              Oz, Mehmet      13393038    84716031
+         NV Cortez Masto, Catherine      19515907    50745983
+         WI         Barnes, Mandela      12979329    52318577
+         AZ             Kelly, Mark      22293909    39245117
+         WI            Johnson, Ron      23160284    37634426
+         AZ         Masters, Blake       18708998    38010263
+         NV       Laxalt, Adam Paul       6535639    48672408
+ campaign_own_spending
+              75709211
+              68726972
+             223503097
+              49392955
+              60637549
+              41770890
+              92715992
+              34717801
+              15559519
+              18604091
+
+=== Bridge match rates (named candidates, canonical contests) ===
+ cycle matched_pct_candidates matched_pct_votes
+  2016                  93.68             99.19
+  2018                  90.00             98.30
+  2020                  89.25             96.88
+  2022                  91.90             96.79
+  2024                  86.29             96.02
+
+=== RCV race: AK at-large 2022 ===
+                candidate_name party_labels general_votes_total rcv1_votes
+             Peltola, Mary S.             D              128553     128755
+             Peltola, Mary S.             D               91266         NA
+                  Palin, Sarah            R               86026         NA
+                  Palin, Sarah            R               67866      68330
+                 Begich, Nick             R               61513      62505
+                 Bye, Chris  #          LIB                4570       4999
+                     Scattered         <NA>                2974         NA
+                     Scattered         <NA>                1108         NA
+                  Begich, Nick            R                   0         NA
+                    Beck, Tim           UND                  NA         NA
+             Wilson, Tremayne             N                  NA         NA
+    Trotter, Richard "Clayton"            R                  NA         NA
+           Welter, Bradley D.             R                  NA         NA
+                  Woodward, Jo            R                  NA         NA
+              Ornelas, Robert           AIP                  NA         NA
+              Howe, John Wayne          AKI                  NA         NA
+     Aguayo, Dennis W. "Denny"            N                  NA         NA
+                 Brown, Robert            N                  NA         NA
+                 Carle, Arlene            N                  NA         NA
+            Foster, Laurel A.             N                  NA         NA
+               Heintz, Ted S.             N                  NA         NA
+                   Knight, Don            N                  NA         NA
+               McCabe, Anne M.            N                  NA         NA
+                Beal, Brian T.          UND                  NA         NA
+      Gibbons, Thomas R. "Tom"            R                  NA         NA
+               Sumner, Maxwell            R                  NA         NA
+        Pellegrini, Silvio E.           UND                  NA         NA
+                Thistle, David          UND                  NA         NA
+           Williams, Jason G.           UND                  NA         NA
+                Milligan, Mike            D                  NA         NA
+          Brelsford, Gregg B.           UND                  NA         NA
+            Melander, Mikel E.            R                  NA         NA
+                  Myers, J.R.           LIB                  NA         NA
+                 Hughes, David          UND                  NA         NA
+         Coghill, John B., Jr.            R                  NA         NA
+                 Claus, Santa           UND                  NA         NA
+                   Notti, Emil            D                  NA         NA
+                     Gross, Al            N                  NA         NA
+             Sweeney, Tara M.             R                  NA         NA
+         Dutchess, Lady Donna             N                  NA         NA
+           Lowenfels, Jeff B.             N                  NA         NA
+           Mettler, Sherry M.           UND                  NA         NA
+                    Bye, Chris          LIB                  NA         NA
+            Halcro, Andrew J.             N                  NA         NA
+          Lyons, Robert "Bob"             R                  NA         NA
+                 Wool, Adam L.            D                  NA         NA
+ Hibler, William D. III "Bill"            N                  NA         NA
+               Wright, Stephen            R                  NA         NA
+      Florschutz, Otto H., III            R                  NA         NA
+             Armstrong, Jay R.            R                  NA         NA
+               Ornelas, Robert          AIP                  NA         NA
+                   Heintz, Ted            N                  NA         NA
+         Pellegrini, Silvio E.          UND                  NA         NA
+                Snowden, Brad             R                  NA         NA
+          Williams, Denise A.             R                  NA         NA
+            Strizak, Sherry A.          UND                  NA         NA
+     Constant, Christopher S.             R                  NA         NA
+            Phelps, Andrew H.             N                  NA         NA
+                 Purham, Randy            R                  NA         NA
+          Brelsford, Gregg B.           UND                  NA         NA
+            Callahan, John T.             R                  NA         NA
+                    Myers, J.R          LIB                  NA         NA
+                Hughes, David           UND                  NA         NA
+            Armstrong, Jay R.             R                  NA         NA
+           Sweeney, Tara M.  #            R                  NA         NA
+         Dutchess, Lady Donna             N                  NA         NA
+            Mettler, Sherry M.          UND                  NA         NA
+            Thomas, Ernest F.             D                  NA         NA
+          Lyons, Robert "Bob"             R                  NA         NA
+        LeBlanc, Davis L., Jr.          UND                  NA         NA
+             Revak, Joshua C.             R                  NA         NA
+                Griffin, Karyn          UND                  NA         NA
+ rcv2_votes rcv3_votes is_winner  winning_stage
+     129786     137263      TRUE    rcv_round_3
+         NA         NA      TRUE general_runoff
+         NA         NA     FALSE           <NA>
+      69399     112471     FALSE           <NA>
+      64499          0     FALSE           <NA>
+          0          0     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+         NA         NA     FALSE           <NA>
+
+=== Fusion race: CT-05 2022 ===
+   candidate_name      line_kind       party_label general_votes combined_votes
+    Hayes, Jahana      candidate                 D        123818             NA
+    Hayes, Jahana      candidate                WF          4020             NA
+    Hayes, Jahana combined_total Combined Parties:            NA         127838
+ Logan, George S.      candidate                 R        123342             NA
+ Logan, George S.      candidate                IP          2492             NA
+ Logan, George S. combined_total Combined Parties:            NA         125834
+ counts_toward_candidate_votes
+                          TRUE
+                          TRUE
+                         FALSE
+                          TRUE
+                          TRUE
+                         FALSE
+
+=== Missing-ID case: FL-19 2020 ===
+              candidate_name result_fec_id             match_status
+           Banyai, Cindy Lyn     H0FL19106                  matched
+ Figlesthaler, William "Fig"     H0FL19114                  matched
+                 Eagle, Dane     H0FL19122                  matched
+               Severson, Dan     H0FL19130                  matched
+               Holden, David     H0FL19155                  matched
+              Aquino, Darren     H0FL19163                  matched
+            Henderson, Randy     H0FL19189                  matched
+         McLaughlin, Christy     H0FL19213                  matched
+                Askar, Casey     H0FL19221                  matched
+               Kowal, Daniel     H0FL19247                  matched
+              Donalds, Byron     H0FL19205 id_not_in_fec_candidates
+               Post, Patrick          <NA>   published_id_malformed
+                     id_source
+ published_in_results_workbook
+ published_in_results_workbook
+ published_in_results_workbook
+ published_in_results_workbook
+ published_in_results_workbook
+ published_in_results_workbook
+ published_in_results_workbook
+ published_in_results_workbook
+ published_in_results_workbook
+ published_in_results_workbook
+ published_in_results_workbook
+        published_id_malformed

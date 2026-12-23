@@ -1,0 +1,17 @@
+[project]
+name = "federal-election-returns-database"
+version = "1.0.0"
+description = "Official federal general-election returns (FEC workbooks 2016-2022, Clerk of the House 2024, FEC presidential results) with an FEC campaign-finance bridge, as one DuckDB database"
+requires-python = ">=3.11"
+dependencies = [
+    # duckdb pinned to the released client version so the artifact's storage
+    # format (v1.0.0) is readable by the shipped python/R clients.
+    "duckdb==1.5.5",
+    "openpyxl>=3.1",
+    "pdfplumber>=0.11",
+    "requests>=2.31",
+    "datapond-build @ git+https://github.com/datapond-db/datapond-build@v0.1.6",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]

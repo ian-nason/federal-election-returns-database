@@ -1,0 +1,100 @@
+{
+ "canonical_contest_counts": {
+  "(2016, 'H', False)": 441,
+  "(2016, 'H', True)": 3,
+  "(2016, 'S', False)": 34,
+  "(2018, 'H', False)": 440,
+  "(2018, 'H', True)": 5,
+  "(2018, 'S', False)": 33,
+  "(2018, 'S', True)": 2,
+  "(2020, 'H', False)": 441,
+  "(2020, 'H', True)": 14,
+  "(2020, 'S', False)": 33,
+  "(2020, 'S', True)": 2,
+  "(2022, 'H', False)": 440,
+  "(2022, 'H', True)": 11,
+  "(2022, 'S', False)": 34,
+  "(2022, 'S', True)": 2,
+  "(2024, 'H', False)": 441,
+  "(2024, 'S', False)": 33,
+  "(2024, 'S', True)": 2
+ },
+ "winner_exceptions": [
+  [
+   2018,
+   "NC",
+   "09",
+   null,
+   0
+  ],
+  [
+   2022,
+   "IN",
+   "02",
+   "full",
+   0
+  ]
+ ],
+ "summary_tab_mismatches": 0,
+ "clerk_recap_check": {
+  "equal": 472,
+  "mismatch": [],
+  "no_recap_published": 0
+ },
+ "house_2024_party_winners": {
+  "R": 220,
+  "D": 215
+ },
+ "presidential_sum_exceptions": [
+  [
+   2020,
+   "TX",
+   11315516,
+   11315056
+  ]
+ ],
+ "electoral_vote_sums": {
+  "2016": 531,
+  "2020": 538,
+  "2024": 538
+ },
+ "clerk_fec_pres_differing_states": [
+  "ME",
+  "NY",
+  "VA"
+ ],
+ "bridge_match_rates": {
+  "by_candidates": 0.9028425965210013,
+  "by_general_votes": 0.9736289051278566
+ },
+ "bridge_status_counts": {
+  "matched_name_mismatch": 41,
+  "not_applicable_write_in_group": 1255,
+  "id_not_in_fec_candidates": 136,
+  "no_id": 550,
+  "published_id_malformed": 105,
+  "ambiguous_ballot_list_match": 5,
+  "matched": 11939,
+  "matched_geo_mismatch": 168,
+  "matched_other_cycle_only": 154
+ },
+ "webl_weball_agreement": 1.0,
+ "principal_links_not_matching_cand_pcc": 706,
+ "ie_total_by_sup_opp": {
+  "2016|": 25979.0,
+  "2016|O": 1121318128.0,
+  "2016|S": 555538784.0,
+  "2018|": 188276.0,
+  "2018|O": 968648790.0,
+  "2018|S": 331605500.0,
+  "2020|": 211834.0,
+  "2020|O": 2350430003.0,
+  "2020|S": 2677291525.0,
+  "2022|": 103829.0,
+  "2022|O": 1547236492.0,
+  "2022|S": 32068264271.0,
+  "2024|": 191943.0,
+  "2024|O": 2554378777.0,
+  "2024|S": 45784528376.0
+ }
+}

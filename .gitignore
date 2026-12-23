@@ -1,0 +1,4 @@
+data/
+federal_election_returns.duckdb
+__pycache__/
+.pytest_cache/
